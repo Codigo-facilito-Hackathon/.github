@@ -3,7 +3,7 @@
 **Asistente de trámites con inteligencia artificial que revisa los documentos de una persona *antes* de
 que salga de casa, para que nadie viaje a una cita y se devuelva por un papel que le faltaba.**
  
-🌐 **Demo:** https://docuvia.amplify.app/ · 🎬 **Video:** _(enlace al video)_ · 🏆 **Reto 3: Impacto Social**
+🌐 **Demo:** https://docuvia.amplify.app/ · 🎬 **Video:** _[Ver Vídeo](https://drive.google.com/drive/folders/1YUW5YFaoRYgZIIcsP3Mptqutk-9m-Ae2?usp=sharing)_ · 🏆 **Reto 3: Impacto Social**
  
 ---
  
