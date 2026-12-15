@@ -95,8 +95,8 @@ flowchart LR
 **Como revisor**
 1. Entre en **Acceso revisores** (arriba a la derecha).
 2. Use la cuenta de demostración:
-   - Correo: `admintest@test.com`
-   - Contraseña: `admintest7`
+   - Correo: `admindocuvia@test.com`
+   - Contraseña: `adminDocuvia7`
 3. Elija una categoría y revise los expedientes: campos extraídos, evidencia y correcciones.
  
 > ⚠️ Es una demo pública con fines de evaluación. Use solo los documentos de ejemplo; no suba documentos
